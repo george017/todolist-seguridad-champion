@@ -17,7 +17,11 @@ RUN npm ci --only=production
 COPY . .
 
 # Exponer el puerto de la app (ajustar si usas otro puerto)
+USER node
+
 EXPOSE 3000
+
+
 
 # Comando de inicio
 CMD ["npm", "start"]

@@ -1,10 +1,15 @@
 {
+  "scripts": {
+    "start": "node index.js"
+  },
   "dependencies": {
     "brace-expansion": "^5.0.9",
     "cors": "^2.8.6",
     "cross-spawn": "^7.0.5",
     "express": "^5.2.1",
+    "express-rate-limit": "^8.7.5",
     "glob": "^10.5.0",
+    "helmet": "^8.3.0",
     "ip-address": "^10.3.1",
     "minimatch": "^10.2.3",
     "tar": "^7.5.20"
